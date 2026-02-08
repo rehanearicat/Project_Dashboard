@@ -41,4 +41,4 @@ Version 2.0 of the Data Jobs Dashboard streamlines the analysis into a highly fo
 - ✨ Report Performance Considerations
 
 ## About This Portfolio
-Each dashboard linked above has its own detailed `README.md` file within its respective project folder. These offer deeper insights into the project objectives, data sources, specific Power BI techniques employed, and a closer look at the dashboard build.
+Each dashboard has its own detailed `README.md` file within its respective project folder. These offer deeper insights into the project objectives, data sources, specific Power BI techniques employed, and a closer look at the dashboard build.
